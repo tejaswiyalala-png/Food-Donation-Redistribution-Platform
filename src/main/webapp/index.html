@@ -1,0 +1,371 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SharePlate - Food Redistribution Platform</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i> FoodShare
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="availableFood.html">Available Food</a>
+            </li>
+
+            <li>
+                <a href="#">How It Works</a>
+            </li>
+
+            <li>
+                <a href="login.html" class="btn btn-outline">Login</a>
+            </li>
+
+            <li>
+                <a href="donate.html" class="btn">Donate Food</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Connect Surplus Food with Empty Plates</h1>
+
+            <p>
+                Redistributing surplus food from events and restaurants
+                to people in need.
+            </p>
+
+            <a href="donate.html" class="btn btn-hero">
+                Start Donating Now
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <!-- COUNTS -->
+        <div class="count-row">
+
+            <div class="count-box">
+                <h3>0</h3>
+                <p>Meals Donated</p>
+            </div>
+
+            <div class="count-box">
+                <h3>0</h3>
+                <p>Donors</p>
+            </div>
+
+            <div class="count-box">
+                <h3>0</h3>
+                <p>Volunteers</p>
+            </div>
+
+        </div>
+
+
+        <!-- TITLE -->
+        <div class="section-title">
+            <h2>Available Food Donations</h2>
+        </div>
+
+
+        <!-- FILTER -->
+        <div class="filter-bar">
+
+            <input type="text"
+                   placeholder="Search by location or food item...">
+
+            <select>
+
+                <option value="">Food Type</option>
+
+                <option value="veg">
+                    Veg
+                </option>
+
+                <option value="non-veg">
+                    Non-Veg
+                </option>
+
+            </select>
+
+
+            <select>
+
+                <option value="">
+                    All Statuses
+                </option>
+
+                <option value="pending">
+                    Pending
+                </option>
+
+                <option value="claimed">
+                    Claimed
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- FOOD GRID -->
+        <div class="food-grid">
+
+
+            <!-- FOOD 1 -->
+            <div class="food-card">
+
+                <div class="card-img"
+                     style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80');">
+
+                    <span class="badge badge-pending">
+                        Pending
+                    </span>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <h3 class="card-title">
+                        Fresh Veg Meals (Serves 25)
+                    </h3>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Jubilee Hills, Hyderabad
+                    </p>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-user"></i>
+                        Donor: Grand Palace Hotel
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <span class="expiry-time">
+                            <i class="fa-regular fa-clock"></i>
+                            Expires in 3 hrs
+                        </span>
+
+                        <!-- CLAIM FOOD -->
+                        <a href="request.html?foodId=1"
+                           class="btn btn-sm">
+                            Claim Food
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FOOD 2 -->
+            <div class="food-card">
+
+                <div class="card-img"
+                     style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80');">
+
+                    <span class="badge badge-claimed">
+                        Claimed
+                    </span>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <h3 class="card-title">
+                        Packaged Bakery Items
+                    </h3>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Ameerpet, Hyderabad
+                    </p>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-user"></i>
+                        Donor: Daily Crust Bakery
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <span class="expiry-time">
+                            <i class="fa-regular fa-clock"></i>
+                            Expires in 6 hrs
+                        </span>
+
+                       <a href="foodDetails.html" class="btn btn-outline btn-sm">
+    View Details
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FOOD 3 -->
+            <div class="food-card">
+
+                <div class="card-img"
+                     style="background-image: url('https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80');">
+
+                    <span class="badge badge-pending">
+                        Pending
+                    </span>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <h3 class="card-title">
+                        Mixed Rice & Curries (Serves 40)
+                    </h3>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Madhapur, Hyderabad
+                    </p>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-user"></i>
+                        Donor: Sri Venkata Catering
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <span class="expiry-time">
+                            <i class="fa-regular fa-clock"></i>
+                            Expires in 2 hrs
+                        </span>
+
+                        <!-- CLAIM FOOD -->
+                        <a href="request.html?foodId=3"
+                           class="btn btn-sm">
+                            Claim Food
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FOOD 4 -->
+            <div class="food-card">
+
+                <div class="card-img"
+                     style="background-image: url('https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=600&q=80');">
+
+                    <span class="badge badge-pending">
+                        Pending
+                    </span>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <h3 class="card-title">
+                        Fresh Market Produce
+                    </h3>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Banjara Hills, Hyderabad
+                    </p>
+
+                    <p class="card-info">
+                        <i class="fa-solid fa-user"></i>
+                        Donor: City Mandi Supply
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <span class="expiry-time">
+                            <i class="fa-regular fa-clock"></i>
+                            Expires in 4 hrs
+                        </span>
+
+                        <!-- CLAIM FOOD -->
+                        <a href="request.html?foodId=4"
+                           class="btn btn-sm">
+                            Claim Food
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 SharePlate.
+            All rights reserved.
+            Building sustainable communities through food redistribution.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

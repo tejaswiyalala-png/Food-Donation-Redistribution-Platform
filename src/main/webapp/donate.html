@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>FoodShare - Donate Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Donate Food</h2>
+
+    <form action="DonateFoodServlet" method="post">
+
+        <label>Food Name:</label>
+        <input type="text" name="foodName" required>
+        <br><br>
+
+        <label>Quantity:</label>
+        <input type="number" name="quantity" required>
+        <br><br>
+
+        <label>Food Type:</label>
+        <select name="foodType" required>
+            <option value="">Select Food Type</option>
+            <option value="Veg">Veg</option>
+            <option value="Non-Veg">Non-Veg</option>
+        </select>
+        <br><br>
+
+        <label>Location:</label>
+        <input type="text" name="location" required>
+        <br><br>
+
+        <label>Expiry Time:</label>
+        <input type="datetime-local" name="expiryTime" required>
+        <br><br>
+
+        <button type="submit">Donate Food</button>
+
+    </form>
+
+</body>
+</html>
